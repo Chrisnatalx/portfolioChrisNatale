@@ -15,7 +15,7 @@ PAIRS = [
     ('<meta name="description" content="Christian Natale, AI Engineer en Buenos Aires. Agentes con LLMs, automatizaciones y producto full stack, contados como una red neuronal.">',
      '<meta name="description" content="Christian Natale, AI Engineer in Buenos Aires. LLM agents, automation and full stack product work, told as a neural network.">'),
     ('<link rel="icon" href="assets/christian.jpg">', '<link rel="icon" href="../assets/christian.jpg">'),
-    ('<link rel="canonical" href="https://portfolio-chris-natale.vercel.app/">', '<link rel="canonical" href="https://portfolio-chris-natale.vercel.app/en/">'),
+    ('<link rel="canonical" href="https://chris-natale.vercel.app/">', '<link rel="canonical" href="https://chris-natale.vercel.app/en/">'),
     ('href="assets/christian-natale-cv.pdf"', 'href="../assets/christian-natale-cv.pdf"'),
     ('"assets/media/', '"../assets/media/'),
     ('aria-label="Demo de Globalex: lista de operaciones, alertas de cruce entre documentos y revisión de campos extraídos con su confianza"', 'aria-label="Globalex demo: operations list, cross-document alerts and review of extracted fields with their confidence"'),
@@ -63,8 +63,8 @@ PAIRS = [
     # imagen para compartir
     ('<meta property="og:description" content="Agentes con LLMs en productos en producción: 79% de conversaciones resueltas sin humano, 1031 pull requests.">',
      '<meta property="og:description" content="LLM agents in products running in production: 79% of conversations resolved with no human, 1031 pull requests.">'),
-    ('<meta property="og:url" content="https://portfolio-chris-natale.vercel.app/">', '<meta property="og:url" content="https://portfolio-chris-natale.vercel.app/en/">'),
-    ('content="https://portfolio-chris-natale.vercel.app/assets/og.png">', 'content="https://portfolio-chris-natale.vercel.app/assets/og-en.png">'),
+    ('<meta property="og:url" content="https://chris-natale.vercel.app/">', '<meta property="og:url" content="https://chris-natale.vercel.app/en/">'),
+    ('content="https://chris-natale.vercel.app/assets/og.png">', 'content="https://chris-natale.vercel.app/assets/og-en.png">'),
     ('<meta property="og:image:alt" content="Christian Natale, AI Engineer, junto a una red neuronal">', '<meta property="og:image:alt" content="Christian Natale, AI Engineer, next to a neural network">'),
     ('<meta property="og:locale" content="es_AR">', '<meta property="og:locale" content="en_US">'),
 

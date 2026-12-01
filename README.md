@@ -2,7 +2,7 @@
 
 Sitio personal con forma de red neuronal: cada nodo del hero es un dato real de la carrera y cada sección es una "capa" del forward pass (entrada → trayectoria → embeddings → atención → salida). Incluye **AlterNata**, un chat con IA que responde solo sobre Christian.
 
-- Producción: https://portfolio-chris-natale.vercel.app (ES) · https://portfolio-chris-natale.vercel.app/en/ (EN)
+- Producción: https://chris-natale.vercel.app (ES) · https://chris-natale.vercel.app/en/ (EN)
 - Hosting: Vercel. **Un push a `main` despliega a producción.**
 
 ## Stack

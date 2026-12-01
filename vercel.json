@@ -38,5 +38,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "portfolio-chris-natale.vercel.app"
+        }
+      ],
+      "destination": "https://chris-natale.vercel.app/:path*",
+      "permanent": true
+    }
   ]
 }
