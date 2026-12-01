@@ -5,10 +5,10 @@
 <!-- Plantilla de la imagen para compartir (1200×630). Se renderiza a assets/og.png y assets/og-en.png con og/render.cjs. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;700&family=Martian+Mono:wght@400&family=Atkinson+Hyperlegible+Next:wght@400;600&display=swap">
 <style>
-  :root { --ink: #120e1d; --line: #2f2748; --fg: #ece8f6; --muted: #a49cbd; --lo: #5b3fd6; --mid: #e0457b; --hi: #ffb347; }
+  :root { --ink: #0d1411; --line: #25352d; --fg: #e6eee8; --muted: #93a89b; --lo: #4f9d77; --mid: #9cc46b; --hi: #e6a067; }
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--ink); color: var(--fg); }
   body { position: relative; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
-    background: radial-gradient(90% 120% at 85% 10%, #241a45 0%, var(--ink) 60%); }
+    background: radial-gradient(90% 120% at 85% 10%, #1a3328 0%, var(--ink) 60%); }
   canvas { position: absolute; right: 0; top: 0; }
   .copy { position: absolute; left: 72px; top: 70px; width: 600px; display: flex; flex-direction: column; gap: 22px; }
   .kicker { font-family: "Martian Mono", monospace; font-size: 17px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
@@ -44,21 +44,21 @@
   // Red estática: 5 capas en la mitad derecha, activación creciente hacia la salida.
   const ctx = document.getElementById('c').getContext('2d');
   const cols = [5, 6, 7, 7, 5], x0 = 700, x1 = 1130, y0 = 70, y1 = 560;
-  const ramp = t => { const a = [[91,63,214],[224,69,123],[255,179,71]]; const i = t < .5 ? 0 : 1, u = t < .5 ? t * 2 : (t - .5) * 2;
+  const ramp = t => { const a = [[79,157,119],[156,196,107],[230,160,103]]; const i = t < .5 ? 0 : 1, u = t < .5 ? t * 2 : (t - .5) * 2;
     return `rgb(${a[i].map((v, k) => Math.round(v + (a[i + 1][k] - v) * u)).join(',')})`; };
   let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
   const L = cols.map((n, l) => Array.from({ length: n }, (_, i) => ({ x: x0 + (x1 - x0) * l / (cols.length - 1), y: y0 + (y1 - y0) * (i + .5) / n, a: Math.min(1, .15 + l * .2 + rnd() * .35) })));
   for (let l = 0; l < L.length - 1; l++) L[l].forEach(A => L[l + 1].forEach(B => {
     if (rnd() > .42) return;
     const hot = A.a > .55 && B.a > .6;
-    ctx.strokeStyle = hot ? ramp((A.a + B.a) / 2) : '#5b3fd6'; ctx.globalAlpha = hot ? .55 : .18; ctx.lineWidth = hot ? 1.6 : 1;
+    ctx.strokeStyle = hot ? ramp((A.a + B.a) / 2) : '#4f9d77'; ctx.globalAlpha = hot ? .55 : .18; ctx.lineWidth = hot ? 1.6 : 1;
     const mx = (A.x + B.x) / 2; ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.bezierCurveTo(mx, A.y, mx, B.y, B.x, B.y); ctx.stroke();
   }));
   ctx.globalAlpha = 1;
   L.flat().forEach(n => {
     const r = 7 + n.a * 4;
     if (n.a > .5) { ctx.fillStyle = ramp(n.a); ctx.globalAlpha = .2; ctx.beginPath(); ctx.arc(n.x, n.y, r + 10 * n.a, 0, 7); ctx.fill(); ctx.globalAlpha = 1; }
-    ctx.fillStyle = '#120e1d'; ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 7); ctx.fill();
+    ctx.fillStyle = '#0d1411'; ctx.beginPath(); ctx.arc(n.x, n.y, r, 0, 7); ctx.fill();
     ctx.lineWidth = 2; ctx.strokeStyle = ramp(n.a); ctx.stroke();
     ctx.fillStyle = ramp(n.a); ctx.beginPath(); ctx.arc(n.x, n.y, r * n.a * .7, 0, 7); ctx.fill();
   });

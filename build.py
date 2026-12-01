@@ -57,6 +57,7 @@ PAIRS = [
     ('<img src="assets/christian-2026.jpg" alt="Christian Natale con un mate frente al río"', '<img src="../assets/christian-2026.jpg" alt="Christian Natale with a mate by the river"'),
     ('<a class="lang" href="en/" hreflang="en" lang="en">EN</a>', '<a class="lang" href="../" hreflang="es" lang="es">ES</a>'),
     ('aria-label="Capas del portfolio"', 'aria-label="Portfolio layers"'),
+    ('aria-label="Cambiar tema claro u oscuro"', 'aria-label="Toggle light or dark theme"'),
     ('>00 entrada<', '>00 input<'), ('>01 trayectoria<', '>01 path<'), ('>03 atención<', '>03 attention<'), ('>04 salida<', '>04 output<'),
 
     # imagen para compartir
